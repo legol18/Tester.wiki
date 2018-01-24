@@ -1,6 +1,6 @@
 Welcome to the Tester wiki!
 
-Simulation project for modeling metacommunity dynamics based on Wang and Loreau paper on "Biodiversity and ecosystem stability across scales in metacommunities" in Ecology letters, Volume 19, Issue 5, May 2016, Pages 510–518.
+Simulation project for modeling metacommunity dynamics based on Wang and Loreau paper on **"Biodiversity and ecosystem stability across scales in metacommunities"** in _Ecology letters, Volume 19, Issue 5, May 2016, Pages 510–518._
 
 This compilaton/execution steps below are for Linux systems. For compiling and running these codes on Windows, please follow your Windows FORTRAN compiler procedure.
 
