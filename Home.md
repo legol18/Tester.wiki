@@ -12,7 +12,7 @@ To check the preliminary results, please compile the linked executable:
 
 (c) _gfortran random.f90 xxxx.f90 -o xx_ (for stochastic calculations - using Euler)
 
-(please replace gfortran with your usual compiler id, xxxx by the file you would like to compile and let xx be the executable name. Execution can be achieved by usual ./xx command on the terminal.)
+(please replace gfortran with your usual compiler id, _xxxx_ by the file you would like to compile and let _xx_ be the executable name. Execution can be achieved by usual _./xx_ command on the terminal.)
 
 Steps to simulation:
 
